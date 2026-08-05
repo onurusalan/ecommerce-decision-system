@@ -1,0 +1,23 @@
+{
+  "source_rows": 1067371,
+  "valid_lines": 1067366,
+  "invalid_lines": 5,
+  "date_min": "2009-12-01",
+  "date_max": "2011-12-09",
+  "gross_sales": 20972594.568000004,
+  "cancellation_amount": 1527415.0,
+  "net_sales": 19445179.568000004,
+  "completed_orders": 41938,
+  "cancellation_orders": 8292,
+  "stock_adjustment_lines": 3457,
+  "stock_adjustment_invoices": 3393,
+  "stock_adjustment_amount": 0.0,
+  "average_order_value": 500.0857114788498,
+  "active_customers": 5881,
+  "repeat_customer_rate": 0.723516408774018,
+  "cancellation_value_rate": 0.0728290910811069,
+  "cancellation_invoice_rate": 0.16508062910611188,
+  "known_customer_sales_coverage": 0.8460292845727794,
+  "countries": 43,
+  "products": 4825
+}

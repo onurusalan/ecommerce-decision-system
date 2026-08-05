@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+data/raw/source/*.xlsx
+data/raw/source/*.zip
+data/interim/
+data/processed/*.csv.gz
+data/processed/*.sqlite
+assets/qa/
+outputs/*.inspect.ndjson

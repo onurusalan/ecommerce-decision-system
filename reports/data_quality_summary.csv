@@ -1,0 +1,13 @@
+check,affected_rows,affected_pct,severity,treatment
+Missing invoice number,0,0.0,Critical,Exclude from KPI calculations
+Unparseable invoice date,0,0.0,Critical,Exclude from time-based KPIs
+Missing stock code,0,0.0,Critical,Exclude from product analysis
+Missing description,4382,0.0041054141437232225,Medium,Retain; label description as unavailable
+Missing customer ID,243007,0.22766872999172733,Medium,Retain for sales; exclude from customer KPIs
+Missing country,0,0.0,Critical,Exclude from country analysis
+Zero quantity,0,0.0,High,Exclude from KPIs
+Negative unit price,5,4.684406827616639e-06,High,Exclude from KPIs and review
+Zero unit price,6202,0.005810538228975679,Low,Retain as zero-value operational line
+Cancellation signal mismatch,3458,0.003239735761979668,Medium,Use C-prefix as cancellation authority; classify non-C negative lines as adjustment
+Duplicate candidate row,67242,0.06299777678051961,Low,Flag only; do not remove without a line identifier
+Invalid analysis line,5,4.684406827616639e-06,High,Exclude from KPI calculations
